@@ -1,0 +1,13 @@
+[package]
+name = "more_hands"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+
+[workspace]
+members = ["BootstrapBevy/blank_window","hello_bevy","hello_world"]
+
+[workspace.dependencies]
+bevy = "0.17.2"
