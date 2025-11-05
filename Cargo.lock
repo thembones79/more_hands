@@ -2605,6 +2605,10 @@ name = "hello_bevy"
 version = "0.1.0"
 
 [[package]]
+name = "hello_test"
+version = "0.1.0"
+
+[[package]]
 name = "hello_world"
 version = "0.1.0"
 
